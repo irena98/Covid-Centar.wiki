@@ -15,7 +15,7 @@
   - Urađeno za ovaj zadatak: Opisan slučaj upotrebe - **Sprovođenje statistike nadležnom licu** (kreiran prateći dijagram aktivnosti) i **analiza sistema**
   - Planirano za naredni zadatak: Prepoznavanje novih slučajeva upotrebe i njihovo opisivanje i preciziranje i dodatni rad na **analizi sistema**
 
-* ***Irina Vasiljević, 1018/2021*** 
+* ***Irena Vasiljević, 1018/2021*** 
   - Urađeno za ovaj zadatak: Opisan slučaj upotrebe - **Kovid propusnice** (kreiran prateći dijagram aktivnosti) i napravljen **dijagram slučajeva upotrebe** 
   - Planirano za naredni zadatak: Prepoznavanje novih slučajeva upotrebe koji se odnose na propusnice i njihovo opisivanje
 
