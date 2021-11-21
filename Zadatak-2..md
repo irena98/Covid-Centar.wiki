@@ -1,12 +1,10 @@
-Bogdan Bojović, 1019/2021
-
 * ***Bogdan Bojović, 1019/2021*** 
   - Urađeno za ovaj zadatak:
   - Planirano za naredni zadatak:
 
 * ***Kosta Grujičić, 1012/2021*** 
-  - Urađeno za ovaj zadatak:
-  - Planirano za naredni zadatak:
+  - Urađeno za ovaj zadatak: Refaktorisana druga/treca doza. Dodat slučaj upotrebe vakcinacije i evidentiranja. Uniformisan sistem prijave.
+  - Planirano za naredni zadatak: Razmatranje modela baze podataka.
 
 * ***Miodrag Radojević, 1012/2020*** 
   - Urađeno za ovaj zadatak: Prepoznati i opisani novi slučajevi upotrebe koji se odnose na prijavu i vakcinaciju.  
