@@ -15,6 +15,6 @@
   - Planirano za naredni zadatak:
 
 * ***Irena Vasiljević, 1018/2021*** 
-  - Urađeno za ovaj zadatak:
-  - Planirano za naredni zadatak:
+  - Urađeno za ovaj zadatak: Dovršeni slučajevi upotrebe koji se odnose na kovid propusnice. Dodat dijagram konteksta i DTP dijagram.
+  - Planirano za naredni zadatak: Prepoznavanje klasa podataka i modeliranje baze.
 
