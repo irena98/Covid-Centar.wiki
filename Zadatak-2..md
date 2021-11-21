@@ -1,7 +1,6 @@
 * ***Bogdan Bojović, 1019/2021*** 
-  - Urađeno za ovaj zadatak:
-  - Planirano za naredni zadatak:
-
+  - Urađeno za ovaj zadatak: Uveden sistem za testiranje, baza podataka za testiranje i evidencija rezultata testiranja. Popravljena vakcinacija narednim dozama.
+  - Planirano za naredni zadatak: Ispravljanje eventualnih nedostataka, rad na planiranim modelima.
 * ***Kosta Grujičić, 1012/2021*** 
   - Urađeno za ovaj zadatak: Refaktorisana druga/treca doza. Dodat slučaj upotrebe vakcinacije i evidentiranja. Uniformisan sistem prijave.
   - Planirano za naredni zadatak: Razmatranje modela baze podataka.
