@@ -11,8 +11,8 @@
   - Planirano za naredni zadatak: Doprinos u pripremi modela baze podataka (dijagram tabela)
 
 * ***Luka Đorović, 1029/2021*** 
-  - Urađeno za ovaj zadatak:
-  - Planirano za naredni zadatak:
+  - Urađeno za ovaj zadatak: Dovršena analiza sistema. Dovršen slučaj upotrebe dostavljanja statistike ministarstvu zdravlja. Dodat slučaj upotrebe dodele specijalnog identifikacionog broja za dohvatanje statistike. 
+  - Planirano za naredni zadatak: Pripremanje modela baze podataka (ER dijagram) 
 
 * ***Irena Vasiljević, 1018/2021*** 
   - Urađeno za ovaj zadatak: Dovršeni slučajevi upotrebe koji se odnose na kovid propusnice. Dodat dijagram konteksta i DTP dijagram.
