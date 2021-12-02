@@ -1,0 +1,20 @@
+* ***Bogdan Bojović, 1019/2021*** 
+
+  - Urađeno za ovaj zadatak: Opisan slučaj upotrebe - **Vakcinacija drugom dozom** 
+  - Planirano za naredni zadatak: Prepoznavanje novih slučajeva upotrebe koji se odnose na vakcinaciju drugom i trećom dozom i njihovo opisivanje
+
+* ***Kosta Grujičić, 1012/2021*** 
+  - Urađeno za ovaj zadatak:  
+  - Planirano za naredni zadatak: 
+
+* ***Miodrag Radojević, 1012/2020*** 
+  - Urađeno za ovaj zadatak:  Doprinos u reorganizaciji i određivanju veza u dijagramu klasa podataka. Definisani i opisani podaci o Osobi u bazi podataka.
+  - Planirano za naredni zadatak: Doprinos u formiranju i reorganizaciji konačne arhitekture sistema.
+
+* ***Luka Đorović, 1029/2021*** 
+  - Urađeno za ovaj zadatak: 
+  - Planirano za naredni zadatak: 
+
+* ***Irena Vasiljević, 1018/2021*** 
+  - Urađeno za ovaj zadatak: 
+  - Planirano za naredni zadatak: 
