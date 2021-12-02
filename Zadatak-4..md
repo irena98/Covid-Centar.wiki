@@ -16,5 +16,5 @@
   - Planirano za naredni zadatak: Predlaganje konacne arhitekture sistema za neke delove informacionog sistema.
 
 * ***Irena Vasiljević, 1018/2021*** 
-  - Urađeno za ovaj zadatak: 
-  - Planirano za naredni zadatak: 
+  - Urađeno za ovaj zadatak: Učestvovanje u kreiranju UML dijagrama klasa, opisani podaci o Kovid ambulantama u bazi. Dodati slučajevi upotrebe koji se tiču administracije sistema, sa pratećim dijagramima. Izmenjeni dijagrami u okviru analize sistema.
+  - Planirano za naredni zadatak: Učestvovanje u opisu arhitekture sistema.
