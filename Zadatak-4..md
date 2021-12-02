@@ -12,8 +12,8 @@
   - Planirano za naredni zadatak: Doprinos u formiranju i reorganizaciji konačne arhitekture sistema.
 
 * ***Luka Đorović, 1029/2021*** 
-  - Urađeno za ovaj zadatak: 
-  - Planirano za naredni zadatak: 
+  - Urađeno za ovaj zadatak: Dodati opisi i dijagrami slucajeva upotrebe koji su vezani za zahtevanje i dostavljanje neophodnih zaliha kovid ambulantama. Opisana svojstva i uloge klasa podataka Lice iz ministarstva, Dohvatanje Statistike i Zahtev za nove zalihe.
+  - Planirano za naredni zadatak: Predlaganje konacne arhitekture sistema za neke delove informacionog sistema.
 
 * ***Irena Vasiljević, 1018/2021*** 
   - Urađeno za ovaj zadatak: 
