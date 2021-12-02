@@ -1,7 +1,7 @@
 * ***Bogdan Bojović, 1019/2021*** 
 
-  - Urađeno za ovaj zadatak: Opisan slučaj upotrebe - **Vakcinacija drugom dozom** 
-  - Planirano za naredni zadatak: Prepoznavanje novih slučajeva upotrebe koji se odnose na vakcinaciju drugom i trećom dozom i njihovo opisivanje
+  - Urađeno za ovaj zadatak: 
+  - Planirano za naredni zadatak: 
 
 * ***Kosta Grujčić, 1012/2021*** 
   - Urađeno za ovaj zadatak: Ispravljeni slučajevi upotrebe kol centra i vakcinacije. Doprinos u reorganizaciji i određivanju veza u dijagramu klasa podataka.
