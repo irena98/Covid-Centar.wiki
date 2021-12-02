@@ -1,7 +1,7 @@
 * ***Bogdan Bojović, 1019/2021*** 
 
-  - Urađeno za ovaj zadatak: 
-  - Planirano za naredni zadatak: 
+  - Urađeno za ovaj zadatak: Doprinos u kreiranju UML dijagrama klasa. Opisani podaci o zaposlenima, podaci o uslugama i podaci o resursima.
+  - Planirano za naredni zadatak: Doprinos u opisu arhitekture sistema.
 
 * ***Kosta Grujčić, 1012/2021*** 
   - Urađeno za ovaj zadatak: Ispravljeni slučajevi upotrebe kol centra i vakcinacije. Doprinos u reorganizaciji i određivanju veza u dijagramu klasa podataka.
