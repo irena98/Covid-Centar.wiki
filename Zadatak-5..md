@@ -1,5 +1,5 @@
 * ***Bogdan Bojović, 1019/2021*** 
-  - Urađeno za ovaj zadatak: Ispravka slučaja upotrebe "Naredna doza vakcine", kreiranje slučajeva upotrebe "Evidentiranje zaražene osobe" i učestvovanje u kreiranju arhitekture i dijagrama sistema.
+  - Urađeno za ovaj zadatak: Ispravka slučaja upotrebe "Naredna doza vakcine", kreiranje slučajeva upotrebe "Evidentiranje zaražene osobe" i učestvovanje u kreiranju arhitekture i dijagrama sistema. Kreiranje dijagrama isporučivanja.
   - Planirano za naredni zadatak: Učešće u kreiranju idejnog predloga interfejsa.
 
 * ***Kosta Grujčić, 1012/2021*** 
@@ -11,7 +11,7 @@
   - Planirano za naredni zadatak: Učešće u kreiranju idejnog predloga interfejsa.
 
 * ***Luka Đorović, 1029/2021*** 
-  - Urađeno za ovaj zadatak: Opis arhitekture sistema i podsistema, kreiranje arhitekture i dijagrama sistema.  
+  - Urađeno za ovaj zadatak: Opis arhitekture sistema i podsistema, kreiranje arhitekture i dijagrama sistema. Kreiranje dijagrama isporučivanja.  
   - Planirano za naredni zadatak: Učešće u kreiranju skica i grafičke vizuelizacije interfejsa.
 
 * ***Irena Vasiljević, 1018/2021*** 
