@@ -11,4 +11,4 @@
   - Urađeno za ove zadatke:
 
 * ***Irena Vasiljević, 1018/2021*** 
-  - Urađeno za ove zadatke:
+  - Urađeno za ove zadatke: Izradjeni primeri interfejsa sa prijavu korisnika i odabir usluge. Korigovan uvod, analiza sistema i jos neki detalji ostalih poglavlja.
